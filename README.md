@@ -1,8 +1,8 @@
 # capstone-project-Expense_Budget_management_system.
 Tech weavers B16 (Vibhum,Adeeop,Pavni)
-1 Objective
-2. Record expenses containing ID, date, category, description, amount and payment mode. Provide add, modify, delete, display, search, total, category-wise, monthly, highest/lowest, budget comparison and permanent storage.
-C PROGRAMMING CONCEPT USED:-
+# Objective
+ Record expenses containing ID, date, category, description, amount and payment mode. Provide add, modify, delete, display, search, total, category-wise, monthly, highest/lowest, budget comparison and permanent storage.
+# C PROGRAMMING CONCEPT USED:-
 1.Data Types & Variables
 2.Operators
 3.Conditional Statements (if-else, switch)
